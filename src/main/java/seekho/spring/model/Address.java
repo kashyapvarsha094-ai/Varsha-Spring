@@ -11,7 +11,6 @@ public class Address {
 		System.out.println("Address.Address()");
 		
 		
-		// TODO Auto-generated constructor stub
 	}
 
 	public Address(int id, String city, String state) {
