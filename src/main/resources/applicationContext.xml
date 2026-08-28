@@ -7,32 +7,18 @@
        https://www.springframework.org/schema/beans/spring-beans.xsd">
 
     <!-- Address Bean -->
-    <bean name="add1" class="seekho.spring.model.Address">
+    <bean name="address1" class="seekho.spring.model.Address">
         <property name="city" value="Pune"/>
         <property name="state" value="Maharastra"/>
     </bean>
 
     <!-- Employee Bean using Setter -->
-    <bean name="emp1" class="seekho.spring.model.Employee">
+    <bean name="emp1" class="seekho.spring.model.Employee" autowire="byType">
         <property name="id" value="1011"/>
         <property name="name" value="Varsha"/>
         <property name="gender" value="female"/>
-        <property name="address" ref="add1"/>
+        <property name="address" ref="address1"/>
     </bean>
 
-    <!-- Address Bean using Constructor -->
-    <bean name="add2" class="seekho.spring.model.Address">
-        <constructor-arg name="id" value="2"/>
-        <constructor-arg name="city" value="Noida"/>
-        <constructor-arg name="state" value="UP"/>
-    </bean>
-
-    <!-- Employee Bean using Constructor -->
-    <bean name="emp2" class="seekho.spring.model.Employee">
-        <constructor-arg name="id" value="222"/>
-        <constructor-arg name="name" value="Reetu"/>
-        <constructor-arg name="gender" value="female"/>
-        <constructor-arg name="address" ref="add2"/>
-    </bean>
-
+    
 </beans>
