@@ -10,6 +10,7 @@ public class Main {
 		ApplicationContext ioc= new ClassPathXmlApplicationContext("applicationContext.xml");
 		
 		Employee bean1 = ioc.getBean( "emp1",Employee.class);
+		
 		System.out.println(bean1);
 		
 		
@@ -18,6 +19,10 @@ public class Main {
 		 * System.out.println(bean2);
 		 * 
 		 */
+
+		  
+		
+
 		
 	}
 
